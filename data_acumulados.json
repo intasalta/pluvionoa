@@ -1425,8 +1425,8 @@
     "Pluviómetro": "El Encón",
     "Departamento": "Capital",
     "Provincia": "Salta",
-    "lat": -24.861831,
-    "lng": -65.529211,
+    "lat": -24.857235,
+    "lng": -65.551157,
     "mm": 128
   },
   {
@@ -1744,8 +1744,8 @@
     "Pluviómetro": "El Encón",
     "Departamento": "Capital",
     "Provincia": "Salta",
-    "lat": -24.861831,
-    "lng": -65.529211,
+    "lat": -24.857235,
+    "lng": -65.551157,
     "mm": 20
   },
   {
@@ -1997,8 +1997,8 @@
     "Pluviómetro": "El Encón",
     "Departamento": "Capital",
     "Provincia": "Salta",
-    "lat": -24.861831,
-    "lng": -65.529211,
+    "lat": -24.857235,
+    "lng": -65.551157,
     "mm": 5
   },
   {
@@ -2283,8 +2283,8 @@
     "Pluviómetro": "El Encón",
     "Departamento": "Capital",
     "Provincia": "Salta",
-    "lat": -24.861831,
-    "lng": -65.529211,
+    "lat": -24.857235,
+    "lng": -65.551157,
     "mm": 7
   },
   {
@@ -2481,8 +2481,8 @@
     "Pluviómetro": "El Encón",
     "Departamento": "Capital",
     "Provincia": "Salta",
-    "lat": -24.861831,
-    "lng": -65.529211,
+    "lat": -24.857235,
+    "lng": -65.551157,
     "mm": 7
   },
   {
@@ -2646,8 +2646,8 @@
     "Pluviómetro": "El Encón",
     "Departamento": "Capital",
     "Provincia": "Salta",
-    "lat": -24.861831,
-    "lng": -65.529211,
+    "lat": -24.857235,
+    "lng": -65.551157,
     "mm": 5
   },
   {
@@ -2888,8 +2888,8 @@
     "Pluviómetro": "El Encón",
     "Departamento": "Capital",
     "Provincia": "Salta",
-    "lat": -24.861831,
-    "lng": -65.529211,
+    "lat": -24.857235,
+    "lng": -65.551157,
     "mm": 54
   },
   {
@@ -3515,8 +3515,8 @@
     "Pluviómetro": "El Encón",
     "Departamento": "Capital",
     "Provincia": "Salta",
-    "lat": -24.861831,
-    "lng": -65.529211,
+    "lat": -24.857235,
+    "lng": -65.551157,
     "mm": 28
   },
   {
@@ -4461,8 +4461,8 @@
     "Pluviómetro": "El Encón",
     "Departamento": "Capital",
     "Provincia": "Salta",
-    "lat": -24.861831,
-    "lng": -65.529211,
+    "lat": -24.857235,
+    "lng": -65.551157,
     "mm": 149
   },
   {
@@ -5594,8 +5594,8 @@
     "Pluviómetro": "El Encón",
     "Departamento": "Capital",
     "Provincia": "Salta",
-    "lat": -24.861831,
-    "lng": -65.529211,
+    "lat": -24.857235,
+    "lng": -65.551157,
     "mm": 207
   },
   {
@@ -6782,8 +6782,8 @@
     "Pluviómetro": "El Encón",
     "Departamento": "Capital",
     "Provincia": "Salta",
-    "lat": -24.861831,
-    "lng": -65.529211,
+    "lat": -24.857235,
+    "lng": -65.551157,
     "mm": 206
   },
   {
@@ -7937,8 +7937,8 @@
     "Pluviómetro": "El Encón",
     "Departamento": "Capital",
     "Provincia": "Salta",
-    "lat": -24.861831,
-    "lng": -65.529211,
+    "lat": -24.857235,
+    "lng": -65.551157,
     "mm": 194
   },
   {
@@ -11644,8 +11644,8 @@
     "Pluviómetro": "El Encón",
     "Departamento": "Capital",
     "Provincia": "Salta",
-    "lat": -24.861831,
-    "lng": -65.529211,
+    "lat": -24.857235,
+    "lng": -65.551157,
     "mm": 22
   },
   {
@@ -12168,6 +12168,17 @@
   {
     "Año": 2026,
     "Mes": 10,
+    "cod": "altoale",
+    "Pluviómetro": "Alto Alegre",
+    "Departamento": "La Viña",
+    "Provincia": "Salta",
+    "lat": -25.283567,
+    "lng": -65.467925,
+    "mm": 26
+  },
+  {
+    "Año": 2026,
+    "Mes": 10,
     "cod": "altosie",
     "Pluviómetro": "Alto de la Sierra",
     "Departamento": "Rivadavia",
@@ -12403,8 +12414,8 @@
     "Pluviómetro": "El Encón",
     "Departamento": "Capital",
     "Provincia": "Salta",
-    "lat": -24.861831,
-    "lng": -65.529211,
+    "lat": -24.857235,
+    "lng": -65.551157,
     "mm": 74
   },
   {
@@ -12768,7 +12779,7 @@
     "Provincia": "Salta",
     "lat": -25.189877,
     "lng": -65.479764,
-    "mm": 16
+    "mm": 26
   },
   {
     "Año": 2026,
@@ -12971,6 +12982,28 @@
   {
     "Año": 2026,
     "Mes": 11,
+    "cod": "aerperico",
+    "Pluviómetro": "AER INTA Perico",
+    "Departamento": "El Carmen",
+    "Provincia": "Jujuy",
+    "lat": -24.386494,
+    "lng": -65.147832,
+    "mm": 17
+  },
+  {
+    "Año": 2026,
+    "Mes": 11,
+    "cod": "altoale",
+    "Pluviómetro": "Alto Alegre",
+    "Departamento": "La Viña",
+    "Provincia": "Salta",
+    "lat": -25.283567,
+    "lng": -65.467925,
+    "mm": 5
+  },
+  {
+    "Año": 2026,
+    "Mes": 11,
     "cod": "altosie",
     "Pluviómetro": "Alto de la Sierra",
     "Departamento": "Rivadavia",
@@ -12999,7 +13032,7 @@
     "Provincia": "Salta",
     "lat": -25.353346,
     "lng": -65.526761,
-    "mm": 6
+    "mm": 15
   },
   {
     "Año": 2026,
@@ -13010,7 +13043,7 @@
     "Provincia": "Salta",
     "lat": -24.584594,
     "lng": -65.361772,
-    "mm": 47
+    "mm": 49
   },
   {
     "Año": 2026,
@@ -13043,7 +13076,7 @@
     "Provincia": "Salta",
     "lat": -24.75741,
     "lng": -65.41112,
-    "mm": 10
+    "mm": 16
   },
   {
     "Año": 2026,
@@ -13076,7 +13109,7 @@
     "Provincia": "Salta",
     "lat": -24.79270009,
     "lng": -65.0304325,
-    "mm": 5
+    "mm": 6
   },
   {
     "Año": 2026,
@@ -13098,7 +13131,7 @@
     "Provincia": "Salta",
     "lat": -24.69020109,
     "lng": -65.10091636,
-    "mm": 8
+    "mm": 9
   },
   {
     "Año": 2026,
@@ -13109,7 +13142,7 @@
     "Provincia": "Salta",
     "lat": -24.6706301,
     "lng": -65.0499433,
-    "mm": 9
+    "mm": 10
   },
   {
     "Año": 2026,
@@ -13230,7 +13263,7 @@
     "Provincia": "Salta",
     "lat": -24.5609968,
     "lng": -65.1850502,
-    "mm": 15
+    "mm": 17
   },
   {
     "Año": 2026,
@@ -13252,7 +13285,7 @@
     "Provincia": "Salta",
     "lat": -22.325145,
     "lng": -62.587618,
-    "mm": 95
+    "mm": 99
   },
   {
     "Año": 2026,
@@ -13285,7 +13318,7 @@
     "Provincia": "Salta",
     "lat": -22.08612,
     "lng": -62.962971,
-    "mm": 184
+    "mm": 193
   },
   {
     "Año": 2026,
@@ -13318,7 +13351,7 @@
     "Provincia": "Salta",
     "lat": -24.6134127,
     "lng": -65.3891557,
-    "mm": 51
+    "mm": 66
   },
   {
     "Año": 2026,
@@ -13340,7 +13373,7 @@
     "Provincia": "Salta",
     "lat": -24.701576,
     "lng": -65.40402,
-    "mm": 27
+    "mm": 37
   },
   {
     "Año": 2026,
@@ -13417,7 +13450,7 @@
     "Provincia": "Salta",
     "lat": -25.10296559469432,
     "lng": -65.54758439680077,
-    "mm": 22
+    "mm": 24
   },
   {
     "Año": 2026,
@@ -13440,6 +13473,17 @@
     "lat": -22.116959,
     "lng": -63.032611,
     "mm": 107
+  },
+  {
+    "Año": 2026,
+    "Mes": 11,
+    "cod": "medialuna",
+    "Pluviómetro": "La Media Luna",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.16616002175183,
+    "lng": -62.916105398145255,
+    "mm": 150
   },
   {
     "Año": 2026,
@@ -13505,7 +13549,7 @@
     "Provincia": "Salta",
     "lat": -25.132822,
     "lng": -65.515391,
-    "mm": 8
+    "mm": 13
   },
   {
     "Año": 2026,
@@ -13549,7 +13593,7 @@
     "Provincia": "Salta",
     "lat": -24.609886,
     "lng": -65.376658,
-    "mm": 47
+    "mm": 56
   },
   {
     "Año": 2026,
@@ -13582,7 +13626,7 @@
     "Provincia": "Salta",
     "lat": -22.477582,
     "lng": -62.796677,
-    "mm": 50
+    "mm": 53
   },
   {
     "Año": 2026,
@@ -13604,7 +13648,7 @@
     "Provincia": "Salta",
     "lat": -24.927083,
     "lng": -65.606375,
-    "mm": 35
+    "mm": 38
   },
   {
     "Año": 2026,
@@ -13615,7 +13659,7 @@
     "Provincia": "Salta",
     "lat": -22.032576,
     "lng": -62.953474,
-    "mm": 117
+    "mm": 127
   },
   {
     "Año": 2026,
@@ -13637,7 +13681,7 @@
     "Provincia": "Salta",
     "lat": -24.743687,
     "lng": -65.485445,
-    "mm": 42
+    "mm": 44
   },
   {
     "Año": 2026,
@@ -13681,7 +13725,7 @@
     "Provincia": "Salta",
     "lat": -25.074174,
     "lng": -65.508401,
-    "mm": 9
+    "mm": 10
   },
   {
     "Año": 2026,
@@ -13692,7 +13736,7 @@
     "Provincia": "Salta",
     "lat": -22.271529,
     "lng": -62.710221,
-    "mm": 114
+    "mm": 122
   },
   {
     "Año": 2026,
@@ -13714,7 +13758,7 @@
     "Provincia": "Salta",
     "lat": -22.465455,
     "lng": -62.475143,
-    "mm": 84
+    "mm": 87
   },
   {
     "Año": 2026,
@@ -13736,7 +13780,7 @@
     "Provincia": "Salta",
     "lat": -24.944337,
     "lng": -65.390405,
-    "mm": 6
+    "mm": 10
   },
   {
     "Año": 2026,
@@ -13747,7 +13791,7 @@
     "Provincia": "Salta",
     "lat": -24.8063648696462,
     "lng": -65.47834350405797,
-    "mm": 20
+    "mm": 22
   },
   {
     "Año": 2026,
@@ -13780,7 +13824,7 @@
     "Provincia": "Salta",
     "lat": -22.042404,
     "lng": -63.030448,
-    "mm": 156
+    "mm": 164
   },
   {
     "Año": 2026,
@@ -13791,6 +13835,6 @@
     "Provincia": "Salta",
     "lat": -24.654866,
     "lng": -65.400645,
-    "mm": 56
+    "mm": 65
   }
 ]
