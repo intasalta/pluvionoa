@@ -13851,13 +13851,46 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "aerperico",
+    "Pluviómetro": "AER INTA Perico",
+    "Departamento": "El Carmen",
+    "Provincia": "Jujuy",
+    "lat": -24.386494,
+    "lng": -65.147832,
+    "mm": 39
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "altosie",
+    "Pluviómetro": "Alto de la Sierra",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.742986,
+    "lng": -62.498435,
+    "mm": 12
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "altovina",
     "Pluviómetro": "Alto La Viña",
     "Departamento": "Dr. Manuel Belgrano",
     "Provincia": "Jujuy",
     "lat": -24.170677,
     "lng": -65.264778,
-    "mm": 11
+    "mm": 14
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "ampasca",
+    "Pluviómetro": "Ampascachi",
+    "Departamento": "La Viña",
+    "Provincia": "Salta",
+    "lat": -25.353346,
+    "lng": -65.526761,
+    "mm": 8
   },
   {
     "Año": 2026,
@@ -13868,7 +13901,7 @@
     "Provincia": "Salta",
     "lat": -24.584594,
     "lng": -65.361772,
-    "mm": 15
+    "mm": 43
   },
   {
     "Año": 2026,
@@ -13879,7 +13912,7 @@
     "Provincia": "Salta",
     "lat": -24.923925,
     "lng": -65.488686,
-    "mm": 32
+    "mm": 34
   },
   {
     "Año": 2026,
@@ -13890,7 +13923,7 @@
     "Provincia": "Salta",
     "lat": -25.02334,
     "lng": -65.504529,
-    "mm": 21
+    "mm": 24
   },
   {
     "Año": 2026,
@@ -13901,7 +13934,7 @@
     "Provincia": "Salta",
     "lat": -24.75741,
     "lng": -65.41112,
-    "mm": 10
+    "mm": 48
   },
   {
     "Año": 2026,
@@ -13917,13 +13950,46 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "camposanto",
+    "Pluviómetro": "EET Galileo Galilei (Campo Santo)",
+    "Departamento": "General Güemes",
+    "Provincia": "Salta",
+    "lat": -24.69020109,
+    "lng": -65.10091636,
+    "mm": 13
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "colmm",
     "Pluviómetro": "Col. Mariano Moreno",
     "Departamento": "General Güemes",
     "Provincia": "Salta",
     "lat": -24.6706301,
     "lng": -65.0499433,
-    "mm": 52
+    "mm": 56
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "comcru",
+    "Pluviómetro": "Com. El Cruce",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.134202,
+    "lng": -62.883381,
+    "mm": 10
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "desemboque",
+    "Pluviómetro": "El Desemboque",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.804757,
+    "lng": -62.941977,
+    "mm": 26
   },
   {
     "Año": 2026,
@@ -13934,7 +14000,7 @@
     "Provincia": "Salta",
     "lat": -24.6457929,
     "lng": -64.9124554,
-    "mm": 20
+    "mm": 21
   },
   {
     "Año": 2026,
@@ -13945,7 +14011,7 @@
     "Provincia": "Jujuy",
     "lat": -24.393152,
     "lng": -65.240711,
-    "mm": 16
+    "mm": 17
   },
   {
     "Año": 2026,
@@ -13956,7 +14022,7 @@
     "Provincia": "Salta",
     "lat": -24.5609968,
     "lng": -65.1850502,
-    "mm": 29
+    "mm": 34
   },
   {
     "Año": 2026,
@@ -13967,7 +14033,18 @@
     "Provincia": "Salta",
     "lat": -24.857235,
     "lng": -65.551157,
-    "mm": 47
+    "mm": 50
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "elparaiso",
+    "Pluviómetro": "El Paraíso",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.325145,
+    "lng": -62.587618,
+    "mm": 14
   },
   {
     "Año": 2026,
@@ -13983,6 +14060,17 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "eperanza",
+    "Pluviómetro": "La Esperanza",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.08612,
+    "lng": -62.962971,
+    "mm": 16
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "fliarojas",
     "Pluviómetro": "Rojas",
     "Departamento": "Rivadavia",
@@ -13994,13 +14082,24 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "granjar",
+    "Pluviómetro": "Granja Rosada",
+    "Departamento": "Chicoana",
+    "Provincia": "Salta",
+    "lat": -25.065457,
+    "lng": -65.486123,
+    "mm": 11
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "gusacha",
     "Pluviómetro": "La Gusacha",
     "Departamento": "Rivadavia",
     "Provincia": "Salta",
     "lat": -22.669018,
     "lng": -62.638115,
-    "mm": 25
+    "mm": 30
   },
   {
     "Año": 2026,
@@ -14011,7 +14110,7 @@
     "Provincia": "Salta",
     "lat": -24.6134127,
     "lng": -65.3891557,
-    "mm": 10
+    "mm": 33
   },
   {
     "Año": 2026,
@@ -14022,7 +14121,7 @@
     "Provincia": "Salta",
     "lat": -24.971025,
     "lng": -65.568833,
-    "mm": 41
+    "mm": 44
   },
   {
     "Año": 2026,
@@ -14033,7 +14132,7 @@
     "Provincia": "Salta",
     "lat": -24.701576,
     "lng": -65.40402,
-    "mm": 17
+    "mm": 41
   },
   {
     "Año": 2026,
@@ -14044,7 +14143,7 @@
     "Provincia": "Salta",
     "lat": -25.012723,
     "lng": -65.649572,
-    "mm": 76
+    "mm": 86
   },
   {
     "Año": 2026,
@@ -14055,7 +14154,18 @@
     "Provincia": "Salta",
     "lat": -25.072152,
     "lng": -65.572838,
-    "mm": 27
+    "mm": 32
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "lasmerce",
+    "Pluviómetro": "Las Mercedes",
+    "Departamento": "Cerrillos",
+    "Provincia": "Salta",
+    "lat": -24.959684,
+    "lng": -65.533405,
+    "mm": 36
   },
   {
     "Año": 2026,
@@ -14066,7 +14176,18 @@
     "Provincia": "Salta",
     "lat": -25.10296559469432,
     "lng": -65.54758439680077,
-    "mm": 16
+    "mm": 22
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "medialuna",
+    "Pluviómetro": "La Media Luna",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.16616002175183,
+    "lng": -62.916105398145255,
+    "mm": 20
   },
   {
     "Año": 2026,
@@ -14077,7 +14198,7 @@
     "Provincia": "Salta",
     "lat": -25.001613,
     "lng": -65.4353,
-    "mm": 14
+    "mm": 18
   },
   {
     "Año": 2026,
@@ -14099,7 +14220,7 @@
     "Provincia": "Jujuy",
     "lat": -24.428642,
     "lng": -65.084427,
-    "mm": 44
+    "mm": 48
   },
   {
     "Año": 2026,
@@ -14110,7 +14231,7 @@
     "Provincia": "Jujuy",
     "lat": -24.436837,
     "lng": -65.169592,
-    "mm": 32
+    "mm": 33
   },
   {
     "Año": 2026,
@@ -14121,7 +14242,7 @@
     "Provincia": "Salta",
     "lat": -25.132822,
     "lng": -65.515391,
-    "mm": 32
+    "mm": 52
   },
   {
     "Año": 2026,
@@ -14132,7 +14253,18 @@
     "Provincia": "Salta",
     "lat": -24.603343,
     "lng": -65.0060563,
-    "mm": 38
+    "mm": 43
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "orcoh",
+    "Pluviómetro": "Orco Huasi",
+    "Departamento": "La Caldera",
+    "Provincia": "Salta",
+    "lat": -24.609886,
+    "lng": -65.376658,
+    "mm": 24
   },
   {
     "Año": 2026,
@@ -14143,7 +14275,18 @@
     "Provincia": "Jujuy",
     "lat": -24.459293,
     "lng": -65.119872,
-    "mm": 20
+    "mm": 25
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "palmitas",
+    "Pluviómetro": "Las Palmitas",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.903215,
+    "lng": -62.494961,
+    "mm": 5
   },
   {
     "Año": 2026,
@@ -14165,7 +14308,18 @@
     "Provincia": "Salta",
     "lat": -24.927083,
     "lng": -65.606375,
-    "mm": 29
+    "mm": 34
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "sanantonio",
+    "Pluviómetro": "San Antonio",
+    "Departamento": "La Viña",
+    "Provincia": "Salta",
+    "lat": -25.47259,
+    "lng": -65.567392,
+    "mm": 5
   },
   {
     "Año": 2026,
@@ -14176,7 +14330,7 @@
     "Provincia": "Salta",
     "lat": -24.743687,
     "lng": -65.485445,
-    "mm": 68
+    "mm": 82
   },
   {
     "Año": 2026,
@@ -14187,7 +14341,7 @@
     "Provincia": "Salta",
     "lat": -25.074174,
     "lng": -65.508401,
-    "mm": 3
+    "mm": 14
   },
   {
     "Año": 2026,
@@ -14198,7 +14352,18 @@
     "Provincia": "Salta",
     "lat": -24.89363,
     "lng": -65.533865,
-    "mm": 54
+    "mm": 61
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "santolu",
+    "Pluviómetro": "Santo Lugares",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.465455,
+    "lng": -62.475143,
+    "mm": 15
   },
   {
     "Año": 2026,
@@ -14214,6 +14379,39 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "selena",
+    "Pluviómetro": "Santa Elena",
+    "Departamento": "Cerrillos",
+    "Provincia": "Salta",
+    "lat": -24.944337,
+    "lng": -65.390405,
+    "mm": 16
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "slchico",
+    "Pluviómetro": "San Lorenzo Chico",
+    "Departamento": "Capital",
+    "Provincia": "Salta",
+    "lat": -24.8063648696462,
+    "lng": -65.47834350405797,
+    "mm": 32
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "trespozos",
+    "Pluviómetro": "Tres Pozos",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.346657,
+    "lng": -63.036783,
+    "mm": 50
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "villamon",
     "Pluviómetro": "Villamontes",
     "Departamento": "Santa Bárbara",
@@ -14221,5 +14419,27 @@
     "lat": -24.10634677607405,
     "lng": -64.40205875397369,
     "mm": 6
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "virgencar",
+    "Pluviómetro": "Virgen del Carmen",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.042404,
+    "lng": -63.030448,
+    "mm": 8
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "wierna",
+    "Pluviómetro": "Wierna",
+    "Departamento": "La Caldera",
+    "Provincia": "Salta",
+    "lat": -24.654866,
+    "lng": -65.400645,
+    "mm": 10
   }
 ]
