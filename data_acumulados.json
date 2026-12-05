@@ -13945,7 +13945,7 @@
     "Provincia": "Salta",
     "lat": -24.79270009,
     "lng": -65.0304325,
-    "mm": 11
+    "mm": 19
   },
   {
     "Año": 2026,
@@ -13983,6 +13983,17 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "comvert",
+    "Pluviómetro": "Com. Las Verientes",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.479806,
+    "lng": -62.391685,
+    "mm": 10
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "desemboque",
     "Pluviómetro": "El Desemboque",
     "Departamento": "Rivadavia",
@@ -14005,6 +14016,17 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "elbordo",
+    "Pluviómetro": "El Bordo",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.454148,
+    "lng": -62.49021,
+    "mm": 12
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "elcarmen",
     "Pluviómetro": "El Carmen",
     "Departamento": "El Carmen",
@@ -14022,7 +14044,7 @@
     "Provincia": "Salta",
     "lat": -24.5609968,
     "lng": -65.1850502,
-    "mm": 34
+    "mm": 38
   },
   {
     "Año": 2026,
@@ -14055,7 +14077,7 @@
     "Provincia": "Salta",
     "lat": -22.839748,
     "lng": -62.800439,
-    "mm": 70
+    "mm": 91
   },
   {
     "Año": 2026,
@@ -14137,6 +14159,17 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "larguero",
+    "Pluviómetro": "Comunidad Larguero",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.473374,
+    "lng": -62.443372,
+    "mm": 13
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "lasceibas",
     "Pluviómetro": "Las Ceibas",
     "Departamento": "Rosario de Lerma",
@@ -14209,7 +14242,7 @@
     "Provincia": "Jujuy",
     "lat": -23.990341,
     "lng": -64.307125,
-    "mm": 1
+    "mm": 7
   },
   {
     "Año": 2026,
@@ -14243,6 +14276,17 @@
     "lat": -25.132822,
     "lng": -65.515391,
     "mm": 52
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "ojoagua",
+    "Pluviómetro": "Ojo de Agua",
+    "Departamento": "Metán",
+    "Provincia": "Salta",
+    "lat": -25.403289910517973,
+    "lng": -64.640016156496,
+    "mm": 23
   },
   {
     "Año": 2026,
@@ -14297,7 +14341,18 @@
     "Provincia": "Salta",
     "lat": -22.477582,
     "lng": -62.796677,
-    "mm": 20
+    "mm": 45
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "pozoyegua",
+    "Pluviómetro": "Pozo La Yegua",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.514962,
+    "lng": -62.45829,
+    "mm": 14
   },
   {
     "Año": 2026,
@@ -14341,7 +14396,18 @@
     "Provincia": "Salta",
     "lat": -25.074174,
     "lng": -65.508401,
-    "mm": 14
+    "mm": 19
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "santaviceste",
+    "Pluviómetro": "Santa Victoria Este",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.271529,
+    "lng": -62.710221,
+    "mm": 20
   },
   {
     "Año": 2026,
@@ -14374,7 +14440,7 @@
     "Provincia": "Jujuy",
     "lat": -23.896693,
     "lng": -64.480157,
-    "mm": 7
+    "mm": 15
   },
   {
     "Año": 2026,
@@ -14418,7 +14484,7 @@
     "Provincia": "Jujuy",
     "lat": -24.10634677607405,
     "lng": -64.40205875397369,
-    "mm": 6
+    "mm": 25
   },
   {
     "Año": 2026,
@@ -14429,7 +14495,7 @@
     "Provincia": "Salta",
     "lat": -22.042404,
     "lng": -63.030448,
-    "mm": 8
+    "mm": 18
   },
   {
     "Año": 2026,
