@@ -13939,13 +13939,24 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "buenlu",
+    "Pluviómetro": "Buen Lugar",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.378379,
+    "lng": -62.624034,
+    "mm": 55
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "cabezabu",
     "Pluviómetro": "Cabeza de Buey",
     "Departamento": "General Güemes",
     "Provincia": "Salta",
     "lat": -24.79270009,
     "lng": -65.0304325,
-    "mm": 23
+    "mm": 24
   },
   {
     "Año": 2026,
@@ -13956,7 +13967,7 @@
     "Provincia": "Salta",
     "lat": -24.69020109,
     "lng": -65.10091636,
-    "mm": 13
+    "mm": 16
   },
   {
     "Año": 2026,
@@ -13978,7 +13989,18 @@
     "Provincia": "Salta",
     "lat": -22.134202,
     "lng": -62.883381,
-    "mm": 10
+    "mm": 34
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "comsanm",
+    "Pluviómetro": "Com. Santa Maria",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.160125,
+    "lng": -62.808884,
+    "mm": 8
   },
   {
     "Año": 2026,
@@ -13989,7 +14011,7 @@
     "Provincia": "Salta",
     "lat": -22.479806,
     "lng": -62.391685,
-    "mm": 10
+    "mm": 24
   },
   {
     "Año": 2026,
@@ -14022,7 +14044,7 @@
     "Provincia": "Salta",
     "lat": -22.454148,
     "lng": -62.49021,
-    "mm": 12
+    "mm": 47
   },
   {
     "Año": 2026,
@@ -14060,13 +14082,24 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "elpalmar",
+    "Pluviómetro": "El Palmar",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.267394,
+    "lng": -62.994902,
+    "mm": 44
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "elparaiso",
     "Pluviómetro": "El Paraíso",
     "Departamento": "Rivadavia",
     "Provincia": "Salta",
     "lat": -22.325145,
     "lng": -62.587618,
-    "mm": 14
+    "mm": 30
   },
   {
     "Año": 2026,
@@ -14088,7 +14121,7 @@
     "Provincia": "Salta",
     "lat": -22.08612,
     "lng": -62.962971,
-    "mm": 16
+    "mm": 52
   },
   {
     "Año": 2026,
@@ -14099,7 +14132,7 @@
     "Provincia": "Salta",
     "lat": -22.111841,
     "lng": -63.06872,
-    "mm": 41
+    "mm": 119
   },
   {
     "Año": 2026,
@@ -14121,7 +14154,7 @@
     "Provincia": "Salta",
     "lat": -22.669018,
     "lng": -62.638115,
-    "mm": 42
+    "mm": 47
   },
   {
     "Año": 2026,
@@ -14165,7 +14198,7 @@
     "Provincia": "Salta",
     "lat": -22.473374,
     "lng": -62.443372,
-    "mm": 13
+    "mm": 36
   },
   {
     "Año": 2026,
@@ -14214,13 +14247,24 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "martaisa",
+    "Pluviómetro": "Marta Isabel",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.116959,
+    "lng": -63.032611,
+    "mm": 60
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "medialuna",
     "Pluviómetro": "La Media Luna",
     "Departamento": "Rivadavia",
     "Provincia": "Salta",
     "lat": -22.16616002175183,
     "lng": -62.916105398145255,
-    "mm": 20
+    "mm": 68
   },
   {
     "Año": 2026,
@@ -14280,6 +14324,17 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "naranjo",
+    "Pluviómetro": "El Naranjo",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.325585,
+    "lng": -62.717147,
+    "mm": 64
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "ojoagua",
     "Pluviómetro": "Ojo de Agua",
     "Departamento": "Metán",
@@ -14330,7 +14385,7 @@
     "Provincia": "Salta",
     "lat": -22.903215,
     "lng": -62.494961,
-    "mm": 18
+    "mm": 23
   },
   {
     "Año": 2026,
@@ -14341,7 +14396,7 @@
     "Provincia": "Salta",
     "lat": -22.477582,
     "lng": -62.796677,
-    "mm": 45
+    "mm": 60
   },
   {
     "Año": 2026,
@@ -14352,7 +14407,7 @@
     "Provincia": "Salta",
     "lat": -22.514962,
     "lng": -62.45829,
-    "mm": 14
+    "mm": 34
   },
   {
     "Año": 2026,
@@ -14364,6 +14419,17 @@
     "lat": -24.927083,
     "lng": -65.606375,
     "mm": 34
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "riconti",
+    "Pluviómetro": "Rincon del Tigre",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.032576,
+    "lng": -62.953474,
+    "mm": 15
   },
   {
     "Año": 2026,
@@ -14429,7 +14495,7 @@
     "Provincia": "Salta",
     "lat": -22.465455,
     "lng": -62.475143,
-    "mm": 15
+    "mm": 35
   },
   {
     "Año": 2026,
@@ -14473,7 +14539,7 @@
     "Provincia": "Salta",
     "lat": -22.346657,
     "lng": -63.036783,
-    "mm": 50
+    "mm": 106
   },
   {
     "Año": 2026,
@@ -14495,7 +14561,7 @@
     "Provincia": "Salta",
     "lat": -22.042404,
     "lng": -63.030448,
-    "mm": 18
+    "mm": 39
   },
   {
     "Año": 2026,
