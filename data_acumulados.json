@@ -13087,7 +13087,7 @@
     "Provincia": "Jujuy",
     "lat": -23.916053,
     "lng": -64.301872,
-    "mm": 26
+    "mm": 29
   },
   {
     "Año": 2026,
@@ -13857,7 +13857,7 @@
     "Provincia": "Jujuy",
     "lat": -24.386494,
     "lng": -65.147832,
-    "mm": 39
+    "mm": 40
   },
   {
     "Año": 2026,
@@ -13868,7 +13868,7 @@
     "Provincia": "Salta",
     "lat": -22.742986,
     "lng": -62.498435,
-    "mm": 12
+    "mm": 107
   },
   {
     "Año": 2026,
@@ -13901,7 +13901,7 @@
     "Provincia": "Salta",
     "lat": -24.584594,
     "lng": -65.361772,
-    "mm": 43
+    "mm": 44
   },
   {
     "Año": 2026,
@@ -13939,6 +13939,17 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "brigada",
+    "Pluviómetro": "Brigada LIF",
+    "Departamento": "Santa Bárbara",
+    "Provincia": "Jujuy",
+    "lat": -23.916053,
+    "lng": -64.301872,
+    "mm": 1
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "buenlu",
     "Pluviómetro": "Buen Lugar",
     "Departamento": "Rivadavia",
@@ -13961,6 +13972,17 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "campola",
+    "Pluviómetro": "Campo Largo",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.553894,
+    "lng": -62.513584,
+    "mm": 92
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "camposanto",
     "Pluviómetro": "EET Galileo Galilei (Campo Santo)",
     "Departamento": "General Güemes",
@@ -13978,7 +14000,7 @@
     "Provincia": "Salta",
     "lat": -24.6706301,
     "lng": -65.0499433,
-    "mm": 59
+    "mm": 60
   },
   {
     "Año": 2026,
@@ -13989,7 +14011,7 @@
     "Provincia": "Salta",
     "lat": -22.134202,
     "lng": -62.883381,
-    "mm": 34
+    "mm": 94
   },
   {
     "Año": 2026,
@@ -14000,7 +14022,7 @@
     "Provincia": "Salta",
     "lat": -22.160125,
     "lng": -62.808884,
-    "mm": 8
+    "mm": 48
   },
   {
     "Año": 2026,
@@ -14011,7 +14033,7 @@
     "Provincia": "Salta",
     "lat": -22.479806,
     "lng": -62.391685,
-    "mm": 24
+    "mm": 154
   },
   {
     "Año": 2026,
@@ -14022,7 +14044,7 @@
     "Provincia": "Salta",
     "lat": -22.804757,
     "lng": -62.941977,
-    "mm": 26
+    "mm": 71
   },
   {
     "Año": 2026,
@@ -14034,6 +14056,17 @@
     "lat": -24.6457929,
     "lng": -64.9124554,
     "mm": 27
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "elaljibe",
+    "Pluviómetro": "El Aljibe",
+    "Departamento": "Santa Bárbara",
+    "Provincia": "Jujuy",
+    "lat": -24.275888,
+    "lng": -64.407917,
+    "mm": 17
   },
   {
     "Año": 2026,
@@ -14077,7 +14110,7 @@
     "Provincia": "Salta",
     "lat": -24.857235,
     "lng": -65.551157,
-    "mm": 50
+    "mm": 51
   },
   {
     "Año": 2026,
@@ -14099,7 +14132,18 @@
     "Provincia": "Salta",
     "lat": -22.325145,
     "lng": -62.587618,
-    "mm": 30
+    "mm": 88
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "elquebra",
+    "Pluviómetro": "El Quebracho",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.542014,
+    "lng": -62.37173,
+    "mm": 65
   },
   {
     "Año": 2026,
@@ -14110,7 +14154,7 @@
     "Provincia": "Salta",
     "lat": -22.839748,
     "lng": -62.800439,
-    "mm": 91
+    "mm": 143
   },
   {
     "Año": 2026,
@@ -14121,7 +14165,7 @@
     "Provincia": "Salta",
     "lat": -22.08612,
     "lng": -62.962971,
-    "mm": 52
+    "mm": 132
   },
   {
     "Año": 2026,
@@ -14132,7 +14176,7 @@
     "Provincia": "Salta",
     "lat": -22.111841,
     "lng": -63.06872,
-    "mm": 119
+    "mm": 143
   },
   {
     "Año": 2026,
@@ -14154,7 +14198,7 @@
     "Provincia": "Salta",
     "lat": -22.669018,
     "lng": -62.638115,
-    "mm": 47
+    "mm": 157
   },
   {
     "Año": 2026,
@@ -14165,7 +14209,7 @@
     "Provincia": "Salta",
     "lat": -24.6134127,
     "lng": -65.3891557,
-    "mm": 33
+    "mm": 37
   },
   {
     "Año": 2026,
@@ -14192,13 +14236,24 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "lapunta",
+    "Pluviómetro": "La Puntana",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.018186,
+    "lng": -62.830203,
+    "mm": 60
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "larguero",
     "Pluviómetro": "Comunidad Larguero",
     "Departamento": "Rivadavia",
     "Provincia": "Salta",
     "lat": -22.473374,
     "lng": -62.443372,
-    "mm": 36
+    "mm": 186
   },
   {
     "Año": 2026,
@@ -14236,6 +14291,17 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "lasvizca",
+    "Pluviómetro": "Las Vachichas",
+    "Departamento": "Santa Bárbara",
+    "Provincia": "Jujuy",
+    "lat": -23.862569,
+    "lng": -64.173231,
+    "mm": 10
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "loslos",
     "Pluviómetro": "Los Los",
     "Departamento": "Chicoana",
@@ -14253,7 +14319,7 @@
     "Provincia": "Salta",
     "lat": -22.116959,
     "lng": -63.032611,
-    "mm": 60
+    "mm": 105
   },
   {
     "Año": 2026,
@@ -14264,7 +14330,7 @@
     "Provincia": "Salta",
     "lat": -22.16616002175183,
     "lng": -62.916105398145255,
-    "mm": 68
+    "mm": 113
   },
   {
     "Año": 2026,
@@ -14287,6 +14353,17 @@
     "lat": -23.990341,
     "lng": -64.307125,
     "mm": 7
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "misionpaz",
+    "Pluviómetro": "Mision La Paz",
+    "Departamento": "Rivadavia",
+    "Provincia": "Salta",
+    "lat": -22.382812,
+    "lng": -62.516435,
+    "mm": 145
   },
   {
     "Año": 2026,
@@ -14341,7 +14418,7 @@
     "Provincia": "Salta",
     "lat": -25.403289910517973,
     "lng": -64.640016156496,
-    "mm": 23
+    "mm": 24
   },
   {
     "Año": 2026,
@@ -14363,7 +14440,7 @@
     "Provincia": "Salta",
     "lat": -24.609886,
     "lng": -65.376658,
-    "mm": 24
+    "mm": 25
   },
   {
     "Año": 2026,
@@ -14385,7 +14462,7 @@
     "Provincia": "Salta",
     "lat": -22.903215,
     "lng": -62.494961,
-    "mm": 23
+    "mm": 36
   },
   {
     "Año": 2026,
@@ -14396,7 +14473,7 @@
     "Provincia": "Salta",
     "lat": -22.477582,
     "lng": -62.796677,
-    "mm": 60
+    "mm": 144
   },
   {
     "Año": 2026,
@@ -14407,7 +14484,7 @@
     "Provincia": "Salta",
     "lat": -22.514962,
     "lng": -62.45829,
-    "mm": 34
+    "mm": 126
   },
   {
     "Año": 2026,
@@ -14429,7 +14506,7 @@
     "Provincia": "Salta",
     "lat": -22.032576,
     "lng": -62.953474,
-    "mm": 15
+    "mm": 95
   },
   {
     "Año": 2026,
@@ -14451,7 +14528,29 @@
     "Provincia": "Salta",
     "lat": -24.743687,
     "lng": -65.485445,
-    "mm": 82
+    "mm": 88
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "santabar",
+    "Pluviómetro": "Finca Santa Bárbara",
+    "Departamento": "Santa Bárbara",
+    "Provincia": "Jujuy",
+    "lat": -24.27,
+    "lng": -64.401036,
+    "mm": 12
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "santalu",
+    "Pluviómetro": "Santa Lucia - Las Vertientes",
+    "Departamento": "Santa Bárbara",
+    "Provincia": "Jujuy",
+    "lat": -24.013553,
+    "lng": -64.209472,
+    "mm": 20
   },
   {
     "Año": 2026,
@@ -14495,7 +14594,7 @@
     "Provincia": "Salta",
     "lat": -22.465455,
     "lng": -62.475143,
-    "mm": 35
+    "mm": 210
   },
   {
     "Año": 2026,
@@ -14539,7 +14638,7 @@
     "Provincia": "Salta",
     "lat": -22.346657,
     "lng": -63.036783,
-    "mm": 106
+    "mm": 131
   },
   {
     "Año": 2026,
@@ -14561,7 +14660,7 @@
     "Provincia": "Salta",
     "lat": -22.042404,
     "lng": -63.030448,
-    "mm": 39
+    "mm": 79
   },
   {
     "Año": 2026,
