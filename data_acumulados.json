@@ -13901,7 +13901,7 @@
     "Provincia": "Salta",
     "lat": -24.584594,
     "lng": -65.361772,
-    "mm": 57
+    "mm": 58
   },
   {
     "Año": 2026,
@@ -14137,6 +14137,17 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "elpuscano",
+    "Pluviómetro": "El Puscano - Municipio Animaná - Pje. El Corralito",
+    "Departamento": "San Carlos",
+    "Provincia": "Salta",
+    "lat": -25.98036009354473,
+    "lng": -65.84724250788545,
+    "mm": 5
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "elquebra",
     "Pluviómetro": "El Quebracho",
     "Departamento": "Rivadavia",
@@ -14209,7 +14220,7 @@
     "Provincia": "Salta",
     "lat": -24.6134127,
     "lng": -65.3891557,
-    "mm": 63
+    "mm": 68
   },
   {
     "Año": 2026,
@@ -14320,6 +14331,17 @@
     "lat": -24.894545291642068,
     "lng": -65.51515067505545,
     "mm": 8
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "losvientos",
+    "Pluviómetro": "INTA OIT San Carlos",
+    "Departamento": "San Carlos",
+    "Provincia": "Salta",
+    "lat": -25.885883,
+    "lng": -65.929983,
+    "mm": 13
   },
   {
     "Año": 2026,
@@ -14451,7 +14473,7 @@
     "Provincia": "Salta",
     "lat": -24.609886,
     "lng": -65.376658,
-    "mm": 37
+    "mm": 39
   },
   {
     "Año": 2026,
@@ -14474,6 +14496,17 @@
     "lat": -22.903215,
     "lng": -62.494961,
     "mm": 47
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "pichu",
+    "Pluviómetro": "Pichu San Carlos",
+    "Departamento": "San Carlos",
+    "Provincia": "Salta",
+    "lat": -25.89862647542008,
+    "lng": -65.9223584300499,
+    "mm": 19
   },
   {
     "Año": 2026,
@@ -14539,7 +14572,7 @@
     "Provincia": "Salta",
     "lat": -24.743687,
     "lng": -65.485445,
-    "mm": 88
+    "mm": 100
   },
   {
     "Año": 2026,
@@ -14682,6 +14715,6 @@
     "Provincia": "Salta",
     "lat": -24.654866,
     "lng": -65.400645,
-    "mm": 21
+    "mm": 22
   }
 ]
