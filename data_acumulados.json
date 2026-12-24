@@ -14071,6 +14071,17 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "elbarrial",
+    "Pluviómetro": "Finca El Barrial",
+    "Departamento": "San Carlos",
+    "Provincia": "Salta",
+    "lat": -25.926126718648735,
+    "lng": -65.94004004639714,
+    "mm": 24
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "elbordo",
     "Pluviómetro": "El Bordo",
     "Departamento": "Rivadavia",
