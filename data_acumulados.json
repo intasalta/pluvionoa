@@ -13978,7 +13978,7 @@
     "Provincia": "Salta",
     "lat": -24.79270009,
     "lng": -65.0304325,
-    "mm": 37
+    "mm": 44
   },
   {
     "Año": 2026,
@@ -14148,6 +14148,17 @@
   {
     "Año": 2026,
     "Mes": 12,
+    "cod": "elbosque",
+    "Pluviómetro": "El bosque",
+    "Departamento": "Cafayate",
+    "Provincia": "Salta",
+    "lat": -26.065302656093703,
+    "lng": -65.94373096152843,
+    "mm": 83
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
     "cod": "elcarmen",
     "Pluviómetro": "El Carmen",
     "Departamento": "El Carmen",
@@ -14165,7 +14176,7 @@
     "Provincia": "Salta",
     "lat": -24.5609968,
     "lng": -65.1850502,
-    "mm": 42
+    "mm": 128
   },
   {
     "Año": 2026,
@@ -14264,7 +14275,7 @@
     "Provincia": "Salta",
     "lat": -25.065457,
     "lng": -65.486123,
-    "mm": 107
+    "mm": 127
   },
   {
     "Año": 2026,
@@ -14287,6 +14298,17 @@
     "lat": -24.6134127,
     "lng": -65.3891557,
     "mm": 143
+  },
+  {
+    "Año": 2026,
+    "Mes": 12,
+    "cod": "intacafa",
+    "Pluviómetro": "INTA AER Cafayate",
+    "Departamento": "Cafayate",
+    "Provincia": "Salta",
+    "lat": -26.068716484928135,
+    "lng": -65.97506267891842,
+    "mm": 85
   },
   {
     "Año": 2026,
@@ -14396,7 +14418,7 @@
     "Provincia": "Salta",
     "lat": -25.10296559469432,
     "lng": -65.54758439680077,
-    "mm": 98
+    "mm": 152
   },
   {
     "Año": 2026,
@@ -14506,7 +14528,7 @@
     "Provincia": "Salta",
     "lat": -25.132822,
     "lng": -65.515391,
-    "mm": 134
+    "mm": 166
   },
   {
     "Año": 2026,
@@ -14649,7 +14671,7 @@
     "Provincia": "Salta",
     "lat": -24.743687,
     "lng": -65.485445,
-    "mm": 178
+    "mm": 179
   },
   {
     "Año": 2026,
@@ -14682,7 +14704,7 @@
     "Provincia": "Salta",
     "lat": -25.074174,
     "lng": -65.508401,
-    "mm": 112
+    "mm": 187
   },
   {
     "Año": 2026,
