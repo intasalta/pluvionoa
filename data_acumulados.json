@@ -14748,7 +14748,7 @@
     "Provincia": "Jujuy",
     "lat": -23.896693,
     "lng": -64.480157,
-    "mm": 39
+    "mm": 63
   },
   {
     "Año": 2026,
@@ -14815,5 +14815,60 @@
     "lat": -24.654866,
     "lng": -65.400645,
     "mm": 105
+  },
+  {
+    "Año": 2027,
+    "Mes": 1,
+    "cod": "elcarmen",
+    "Pluviómetro": "El Carmen",
+    "Departamento": "El Carmen",
+    "Provincia": "Jujuy",
+    "lat": -24.393152,
+    "lng": -65.240711,
+    "mm": 1
+  },
+  {
+    "Año": 2027,
+    "Mes": 1,
+    "cod": "lasceibas",
+    "Pluviómetro": "Las Ceibas",
+    "Departamento": "Rosario de Lerma",
+    "Provincia": "Salta",
+    "lat": -25.012723,
+    "lng": -65.649572,
+    "mm": 5
+  },
+  {
+    "Año": 2027,
+    "Mes": 1,
+    "cod": "narachi",
+    "Pluviómetro": "El Naranjo - Chicoana",
+    "Departamento": "Chicoana",
+    "Provincia": "Salta",
+    "lat": -25.132822,
+    "lng": -65.515391,
+    "mm": 5
+  },
+  {
+    "Año": 2027,
+    "Mes": 1,
+    "cod": "ovejeria",
+    "Pluviómetro": "Ovejería",
+    "Departamento": "El Carmen",
+    "Provincia": "Jujuy",
+    "lat": -24.459293,
+    "lng": -65.119872,
+    "mm": 1
+  },
+  {
+    "Año": 2027,
+    "Mes": 1,
+    "cod": "quijano",
+    "Pluviómetro": "Finca Quijano",
+    "Departamento": "Rosario de Lerma",
+    "Provincia": "Salta",
+    "lat": -24.927083,
+    "lng": -65.606375,
+    "mm": 2
   }
 ]
